@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>game-tetris | @jmjlabs SRS Tetromino Matrix Engine</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <header class="topbar">
+      <div class="brand">
+        <span class="badge">jmjlabs</span>
+        <h1>game-tetris</h1>
+      </div>
+      <div class="controls">
+        <button id="play-btn" type="button" class="btn btn-primary">Play</button>
+        <button id="pause-btn" type="button" class="btn">Pause</button>
+        <button id="help-btn" type="button" class="btn">Help / Scores</button>
+        <button id="sound-btn" type="button" class="btn">Audio: On</button>
+        <button id="quit-btn" type="button" class="btn">Quit</button>
+      </div>
+    </header>
+
+    <section class="workspace">
+      <div class="stage-wrap">
+        <canvas id="tetris-canvas" width="420" height="720" aria-label="Tetris 10x20 Matrix"></canvas>
+      </div>
+
+      <aside class="sidebar">
+        <div class="panel">
+          <div class="panel-label">SCORE</div>
+          <div class="panel-value" id="score-val">0</div>
+        </div>
+        <div class="panel-row">
+          <div class="panel">
+            <div class="panel-label">LEVEL</div>
+            <div class="panel-value" id="level-val">1</div>
+          </div>
+          <div class="panel">
+            <div class="panel-label">LINES</div>
+            <div class="panel-value" id="lines-val">0</div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-label">HIGH SCORES</div>
+          <ol class="score-list" id="highscore-list">
+            <li>0</li>
+          </ol>
+        </div>
+        <div class="panel keyguide">
+          <div class="panel-label">CONTROLS</div>
+          <ul>
+            <li><strong>&larr; / &rarr;</strong> Move Left / Right</li>
+            <li><strong>&uarr; / X</strong> Rotate Clockwise</li>
+            <li><strong>Z / Ctrl</strong> Rotate Counter-CW</li>
+            <li><strong>&darr;</strong> Soft Drop</li>
+            <li><strong>Space</strong> Hard Drop</li>
+            <li><strong>C / Shift</strong> Hold Piece</li>
+            <li><strong>P</strong> Pause / Resume</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

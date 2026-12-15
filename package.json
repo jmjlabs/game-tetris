@@ -1,0 +1,16 @@
+{
+  "name": "@jmjlabs/game-tetris",
+  "version": "1.0.0",
+  "description": "Deterministic 10x20 HTML5 Canvas Tetris engine implementing Super Rotation System (SRS) wall kicks, 7-bag permutation generator, lock-delay gravity, and persistent leaderboard.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "lint": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "bun-types": "^1.2.0",
+    "typescript": "^5.7.0"
+  }
+}
